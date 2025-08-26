@@ -1,0 +1,9 @@
+// Placeholder image for Cooking Oil
+// In a real implementation, this would be an actual image file
+// For now, we'll create a simple SVG placeholder
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#FFA500"/>
+  <text x="50%" y="50%" font-family="Arial" font-size="20" fill="#8B4513" text-anchor="middle" dominant-baseline="middle">
+    Cooking Oil Placeholder
+  </text>
+</svg>
